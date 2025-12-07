@@ -1,0 +1,23 @@
+{
+  "voteban": {
+    "user_cooldown": 30,
+    "target_cooldown": 10,
+    "vote_goal": 10,
+    "vote_timeout": 15
+  },
+  "moderation": {
+    "antispam": {"enabled": true},
+    "antilinks": {"enabled": true},
+    "antimat": {"enabled": true},
+    "warn_system": {"enabled": true},
+    "reposts_allowed": {"enabled": false}
+  },
+  "rang_system": {
+    "enabled": true,
+    "thresholds": {
+      "10": "Новичок",
+      "150": "Бывает",
+      "350": "Эксперт"
+    }
+  }
+}
